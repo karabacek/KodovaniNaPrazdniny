@@ -10,6 +10,13 @@ body {
     color: #222;
 }
 
+.menu-toggle {
+  display: none;
+  font-size: 32px;
+  cursor: pointer;
+  color: white;
+}
+
 .header {
     background: #156da3;
     color: white;
@@ -137,40 +144,49 @@ body {
 }
 
 @media (max-width: 1024px) {
+    .nav {
+        display: none;
+    }
 
-  .page {
-    grid-template-columns: 1fr;
-    max-width: 700px;
-  }
+    .menu-toggle {
+        display: block;
+    }
 
-  .yellow {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .page {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+    }
 
-  .orange {
-    display: none;
-  }
+    .yellow {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
-  .red {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .orange {
+        display: none;
+    }
 
-  .sidebar {
-    max-width: none;
-    min-height: 200px;
-    margin-top: 15px;
-  }
+    .red {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
-  .footer__inner {
-    justify-content: center;
-  }
+    .sidebar {
+        max-width: none;
+        min-height: 200px;
+        margin-top: 15px;
+    }
 
-  .box--footer {
-    max-width: calc(50% - 8px);
-    max-height: 100px;
-  }
+    .footer__inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
 
-  .box--footer:last-child {
-    width: 100%;
-  }
+    .box--footer {
+        flex: 0 0 calc(50% - 8px);
+        height: 100px;
+    } 
+
+    .box--footer:last-child{
+        flex: 0 0 100%;
+    }
 }
