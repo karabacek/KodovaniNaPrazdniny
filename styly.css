@@ -135,3 +135,42 @@ body {
     justify-content: center;
     flex-wrap: wrap;
 }
+
+@media (max-width: 1024px) {
+
+  .page {
+    grid-template-columns: 1fr;
+    max-width: 700px;
+  }
+
+  .yellow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .orange {
+    display: none;
+  }
+
+  .red {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar {
+    max-width: none;
+    min-height: 200px;
+    margin-top: 15px;
+  }
+
+  .footer__inner {
+    justify-content: center;
+  }
+
+  .box--footer {
+    max-width: calc(50% - 8px);
+    max-height: 100px;
+  }
+
+  .box--footer:last-child {
+    width: 100%;
+  }
+}
