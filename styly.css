@@ -74,7 +74,7 @@ body {
 
 .active {
     border: 5px solid #c66a1e;
-    
+    color:#c66a1e;
 }
 
 .dot {
